@@ -6,7 +6,7 @@ import {
   Toggle,
   game,
 } from 'cc';
-import { Config } from '../config';
+import { Config } from '../../config';
 const { ccclass, type } = _decorator;
 
 @ccclass('Settings')

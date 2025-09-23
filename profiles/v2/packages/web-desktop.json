@@ -13,7 +13,8 @@
       "outputName": "web-desktop-001",
       "mainBundleCompressionType": "merge_dep",
       "platform": "web-desktop",
-      "mainBundleIsRemote": false
+      "mainBundleIsRemote": false,
+      "name": "ProgMaster-test-fps"
     },
     "taskOptionsMap": {
       "1758541061203": {

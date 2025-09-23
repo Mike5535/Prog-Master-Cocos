@@ -3,13 +3,8 @@ import {
   Component,
   Node,
   Vec3,
-  Vec2,
   Animation,
-  lerp,
   AnimationClip,
-  AnimationState,
-  animation,
-  AnimationComponent,
   RigidBody,
   ColliderComponent,
   ICollisionEvent,
@@ -45,7 +40,7 @@ export class CharacterController extends Component {
   joyStick: JoyStick | null = null;
 
   @property
-  jumpForce = 5;
+  jumpForce = 1;
 
   @type(OrbitCamera)
   orbitCamera: OrbitCamera | null = null;
@@ -195,7 +190,9 @@ export class CharacterController extends Component {
 
     if (input.key.space || (this.joyStick && this.joyStick.jump)) {
       if (this._grounded) {
-        this.rigidBody!.applyImpulse(tempVec3.set(0, this.jumpForce, 0));
+        this.rigidBody!.applyImpulse(
+          tempVec3.set(0, this.jumpForce, 0)
+        );
       }
     }
 
